@@ -17,7 +17,7 @@ A React-based platform that lets students discover and enroll in courses with ea
 Clone the repo and install dependencies:
 
 \`\`\`bash
-git clone https://github.com/yourusername/myacademy.git
+git clone https://github.com/meritCodes/myacademy.git
 cd myacademy
 npm install
 npm start
